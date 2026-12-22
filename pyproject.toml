@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clipchef"
+version = "1.0.0"
+description = "剪个小厨：零依赖的中文短视频剪辑工具箱，基于 ffmpeg-skill (MIT) 改编"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "passlife02" }]
+keywords = ["ffmpeg", "video", "short-video", "cli", "chinese"]
+dependencies = []
+
+[project.scripts]
+clipchef = "clipchef.cli:main"
+
+[tool.setuptools]
+packages = ["clipchef"]
